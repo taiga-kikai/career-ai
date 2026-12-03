@@ -47,8 +47,8 @@ return [
     'gemini' => [
         'api_key' => env('GEMINI_API_KEY'),
         'model' => env('GEMINI_MODEL', 'gemini-3.5-flash-lite'),
-        // Gemini Interactions APIのバージョン。v1betaを標準にし、Renderの環境変数でv1と比較できます。
-        'api_version' => env('GEMINI_API_VERSION', 'v1beta'),
+        // Gemini Interactions APIのバージョン。既定は従来のv1。Renderの環境変数でv1betaと比較できます。
+        'api_version' => env('GEMINI_API_VERSION', 'v1'),
     ],
 
     // Google OAuthのクライアント情報と、Googleから戻るURLです。
