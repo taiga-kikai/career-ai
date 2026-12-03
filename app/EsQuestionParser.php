@@ -74,12 +74,16 @@ class EsQuestionParser
         $prompt = "あなたは就職活動のES整理アシスタントです。以下の貼り付け文章から、企業の質問文と応募者の回答を順番どおりに抽出してJSONにしてください。質問や回答を創作・要約せず、判別できない箇所は原文を保ってください。\n\n<貼り付け文章>\n{$rawText}\n</貼り付け文章>";
 
         $model = config('services.gemini.model', 'gemini-3.5-flash-lite');
+        $apiVersion = config('services.gemini.api_version', 'v1beta');
+        if (! in_array($apiVersion, ['v1', 'v1beta'], true)) {
+            $apiVersion = 'v1beta';
+        }
 
         try {
             $response = Http::withHeaders(['x-goog-api-key' => config('services.gemini.api_key')])
                 ->connectTimeout(5)
                 ->timeout(45)
-                ->post('https://generativelanguage.googleapis.com/v1/interactions', [
+                ->post('https://generativelanguage.googleapis.com/'.$apiVersion.'/interactions', [
                     'model' => $model,
                     'input' => $prompt,
                     'store' => false,
@@ -92,6 +96,7 @@ class EsQuestionParser
         } catch (ConnectionException $exception) {
             Log::error('Gemini ES parse connection failed', [
                 'model' => $model,
+                'api_version' => $apiVersion,
                 'exception_class' => $exception::class,
             ]);
 
@@ -118,6 +123,7 @@ class EsQuestionParser
 
             Log::error('Gemini ES parse request rejected', [
                 'model' => $model,
+                'api_version' => $apiVersion,
                 'http_status' => $response->status(),
                 'provider_code' => $providerError['code'] ?? $response->status(),
                 'provider_status' => $providerError['status'] ?? null,
