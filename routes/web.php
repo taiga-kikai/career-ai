@@ -9,9 +9,6 @@ use App\Http\Controllers\HomeController;
 use App\Http\Controllers\InterviewPreparationController;
 use App\Http\Controllers\InvitationController;
 use App\Http\Controllers\ScheduleController;
-use Illuminate\Http\Client\ConnectionException;
-use Illuminate\Http\Request;
-use Illuminate\Support\Facades\Http;
 use Illuminate\Support\Facades\Route;
 
 // ログイン前に使う画面、認証、招待登録のルートです。
@@ -23,41 +20,6 @@ Route::post('/invite/{token}', [InvitationController::class, 'store'])->middlewa
 
 // ここから下はログイン済みユーザーだけが使える機能です。
 Route::middleware('auth')->group(function (): void {
-    // Geminiの地域エラー調査用。所有者だけがRenderの送信元IPを一時確認できます。
-    Route::get('/diagnostics/egress-ip', function (Request $request) {
-        $ownerEmail = mb_strtolower(trim((string) config('services.neon.owner_email')));
-        $userEmail = mb_strtolower(trim((string) $request->user()->email));
-
-        if ($ownerEmail === '' || ! hash_equals($ownerEmail, $userEmail)) {
-            abort(404);
-        }
-
-        try {
-            $response = Http::accept('text/plain')
-                ->connectTimeout(5)
-                ->timeout(10)
-                ->get('https://checkip.amazonaws.com');
-        } catch (ConnectionException) {
-            return response()->json(['message' => '送信元IPの確認サービスへ接続できませんでした。'], 502);
-        }
-
-        if (! $response->successful()) {
-            return response()->json(['message' => '送信元IPの確認サービスがエラーを返しました。'], 502);
-        }
-
-        $ipAddress = trim($response->body());
-
-        if (filter_var($ipAddress, FILTER_VALIDATE_IP) === false) {
-            return response()->json(['message' => '確認サービスから有効なIPアドレスを取得できませんでした。'], 502);
-        }
-
-        return response()->json([
-            'observed_egress_ip' => $ipAddress,
-            'checked_via' => 'checkip.amazonaws.com',
-            'note' => 'これは確認リクエストで観測したIPです。Google向け通信ではRenderの公開範囲内の別IPが使われる場合があります。',
-        ]);
-    })->name('diagnostics.egress-ip');
-
     Route::post('/logout', [AuthController::class, 'logout'])->name('logout');
     Route::get('/google-calendar/connect', [GoogleCalendarController::class, 'connect'])->name('google-calendar.connect');
     Route::get('/google-calendar/callback', [GoogleCalendarController::class, 'callback'])->name('google-calendar.callback');
