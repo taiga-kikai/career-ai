@@ -63,3 +63,5 @@ Use these checklists when performing complex setups. Copy the relevant checklist
 - [ ] Verify the domain (`domain:verify -n`)
 - [ ] Confirm verification passed
 ```
+
+<!-- クラウド公開前後に確認する項目 -->
