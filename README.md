@@ -15,6 +15,54 @@ GitHubで「どこに何があるか」を見るときは、まずこの表か�
 | [`database/migrations/`](database/migrations) | データベースの表や項目を作るための設計書です。実際の応募データが入っているわけではありません。 |
 | [`config/`](config) | データベースの接続方法など、アプリを動かす設定をまとめています。 |
 
+### GitHubのトップに並ぶフォルダとファイル
+
+一覧の灰色の文字は変更履歴です。ファイル自体の役割は、下の表で名前から探せます。
+
+| 名前 | 初心者向けの説明 |
+| --- | --- |
+| [`.agents/skills`](.agents/skills) | Codexなどの開発支援AIに、作業手順を伝える資料。アプリの動作には使いません。 |
+| [`app`](app) | Laravelで動くアプリ本体。応募先の登録、ESの整理、予定の連携などの処理が入っています。 |
+| [`bootstrap`](bootstrap) | Laravelを起動し、アプリ全体に共通する設定を読み込む場所です。 |
+| [`config`](config) | データベースや外部サービスの接続方法などを定義する場所です。 |
+| [`database`](database) | データベースの表や項目を作る手順と、初期データを用意するコードです。 |
+| [`docs`](docs) | ファイル案内や機能紹介など、開発・説明に使う資料です。 |
+| [`public`](public) | ブラウザから直接アクセスできる公開用フォルダ。アプリの入口や公開画像などがあります。 |
+| [`resources`](resources) | 画面のひな型（Blade）、見た目（CSS）、画面上の動き（JavaScript）を作る元ファイルです。 |
+| [`routes`](routes) | どのURLや操作を、どの処理に渡すかを決めます。Web画面の入口は `web.php` です。 |
+| [`storage`](storage) | ログやキャッシュなど、アプリの動作中にできるファイルの置き場所です。 |
+| [`tests`](tests) | アプリが想定どおり動くかを自動で確かめるコードです。 |
+
+<details>
+<summary>トップにある設定ファイル・資料の説明も見る</summary>
+
+| 名前 | 初心者向けの説明 |
+| --- | --- |
+| [`.dockerignore`](.dockerignore) | Dockerの実行環境を組み立てる際、取り込まないファイルを指定します。 |
+| [`.editorconfig`](.editorconfig) | インデントや改行など、エディターの書式をそろえる設定です。 |
+| [`.env.example`](.env.example) | DBやAPIなど、各自の環境で設定する項目の見本です。 |
+| [`.gitattributes`](.gitattributes) | 改行の扱いなど、ファイルをGitでどう扱うかを指定します。 |
+| [`.gitignore`](.gitignore) | 個人用の設定や生成ファイルなど、Gitの履歴に入れないものを指定します。 |
+| [`.npmrc`](.npmrc) | JavaScriptのパッケージ管理ツールであるnpmの設定です。 |
+| [`AGENTS.md`](AGENTS.md) | Codexなどの開発支援AI向けに、このリポジトリの作業ルールをまとめています。 |
+| [`CHANGELOG.md`](CHANGELOG.md) | 何を追加・修正したかを記録した変更履歴です。 |
+| [`CLAUDE.md`](CLAUDE.md) | Claude Codeでこのリポジトリを扱うときの案内です。 |
+| [`Dockerfile`](Dockerfile) | 公開時などに使うDocker実行環境を、何からどう組み立てるかを書いたレシピです。 |
+| [`README.md`](README.md) | 今読んでいる案内。アプリの概要や使い方、起動方法をまとめています。 |
+| [`VERSION`](VERSION) | アプリの現在のバージョン番号です。 |
+| [`artisan`](artisan) | Laravelのコマンドの入口。`php artisan` で起動やDBの準備などを行います。 |
+| [`boost.json`](boost.json) | Laravel Boostという開発支援ツールの設定です。 |
+| [`composer.json`](composer.json) | PHPのライブラリのうち、このアプリに必要なものや実行コマンドを指定します。 |
+| [`composer.lock`](composer.lock) | 実際にインストールするPHPライブラリのバージョンを固定します。 |
+| [`docker-entrypoint.sh`](docker-entrypoint.sh) | Dockerが起動するときに、DBの準備などを行う手順です。 |
+| [`package-lock.json`](package-lock.json) | 実際にインストールするJavaScript関連パッケージのバージョンを固定します。 |
+| [`package.json`](package.json) | CSSやJavaScriptを扱うためのパッケージと、ビルドなどのコマンドを指定します。 |
+| [`phpunit.xml`](phpunit.xml) | PHPの自動テストで使う設定です。 |
+| [`render.yaml`](render.yaml) | Renderにアプリを公開するための設定です。 |
+| [`vite.config.js`](vite.config.js) | ViteがCSSやJavaScriptをどうまとめるかの設定です。 |
+
+</details>
+
 **例：応募先を保存する流れ**  
 [登録画面](resources/views/applications.blade.php)で入力する → [保存リクエストの入口](routes/web.php#L33)が担当の処理に渡す → [コントローラーの `store()`](app/Http/Controllers/ApplicationManagementPreviewController.php#L53) が会社名などを確認し、[`CareerApplication` モデル](app/Models/CareerApplication.php)を通じて保存する。
 
