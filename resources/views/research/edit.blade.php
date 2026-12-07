@@ -17,3 +17,4 @@
     <div class="mt-6 flex flex-wrap justify-end gap-2"><a href="{{ route('research.index', ['category' => $application->category]) }}" class="rounded-xl border border-[#e8ddce] px-4 py-2.5 text-sm font-semibold text-[#685442]">キャンセル</a><button type="submit" class="rounded-xl bg-[#31574a] px-5 py-2.5 text-sm font-semibold text-white hover:bg-[#25483d]">保存してランキング更新</button></div>
 </form>
 @endsection
+{{-- 給与や休日など会社情報を編集する画面 --}}
