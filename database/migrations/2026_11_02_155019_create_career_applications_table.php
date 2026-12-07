@@ -1,4 +1,5 @@
 <?php
+// 応募状況を保存する表を作る
 
 use Illuminate\Database\Migrations\Migration;
 use Illuminate\Database\Schema\Blueprint;
