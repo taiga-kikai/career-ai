@@ -1,4 +1,5 @@
 <?php
+// 動作記録やエラーの出力先の設定
 
 use Monolog\Handler\NullHandler;
 use Monolog\Handler\StreamHandler;
