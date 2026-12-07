@@ -1,3 +1,4 @@
+# アプリの保存ファイルをGitから除外
 *
 !private/
 !public/
