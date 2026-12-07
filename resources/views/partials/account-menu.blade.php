@@ -12,3 +12,4 @@
         <form method="POST" action="{{ route('logout') }}" class="mt-1 border-t border-[#eee3d4] pt-2">@csrf<button type="submit" class="w-full rounded-xl px-3 py-2 text-left text-xs font-medium text-[#98553c] hover:bg-[#fbf0e6]">ログアウト</button></form>
     </div>
 </details>
+{{-- アカウント操作を開く共通メニュー --}}
