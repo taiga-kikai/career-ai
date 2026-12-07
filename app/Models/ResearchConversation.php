@@ -1,4 +1,5 @@
 <?php
+// 旧企業研究の会話データ定義
 
 namespace App\Models;
 
