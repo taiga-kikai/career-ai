@@ -19,3 +19,4 @@
     <section class="rounded-[1.5rem] border border-dashed border-[#d9c7af] bg-[#fffaf3] px-6 py-14 text-center"><p class="font-semibold">まだES・書類は登録されていません</p><p class="mt-2 text-sm text-[#80684f]">企業に提出した内容を貼り付けて、ここに保存できます。</p><a href="{{ route('documents.create', ['category' => $application->category, 'application' => $application->id]) }}" class="mt-5 inline-flex rounded-xl bg-[#31574a] px-4 py-3 text-sm font-semibold text-white hover:bg-[#25483d]">最初のESを追加</a></section>
 @endforelse
 @endsection
+{{-- 応募先ごとに保存したESを表示する画面 --}}
