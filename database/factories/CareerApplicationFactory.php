@@ -1,4 +1,5 @@
 <?php
+// 応募先のサンプルを作るテスト補助
 
 namespace Database\Factories;
 
