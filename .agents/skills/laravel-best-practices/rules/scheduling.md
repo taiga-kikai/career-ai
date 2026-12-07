@@ -59,3 +59,5 @@ Schedule::daily()
 ## Bound work inside the task
 
 The scheduler does not provide a `takeUntilTimeout()` event method or terminate arbitrary tasks at a deadline. Bound work in the command or job itself by processing finite chunks, checking a deadline, or dispatching queue jobs with suitable timeouts. Use operating-system or process controls when hard termination is required.
+
+<!-- 定期的に処理を実行する手順 -->
