@@ -154,3 +154,5 @@ class Integration extends Model
     }
 }
 ```
+
+<!-- コードやテストで安全性を確認する手順 -->
