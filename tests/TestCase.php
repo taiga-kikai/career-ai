@@ -1,4 +1,5 @@
 <?php
+// アプリの自動テストで使う共通の土台
 
 namespace Tests;
 
