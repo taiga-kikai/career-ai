@@ -291,3 +291,5 @@ When the user asks how something works or needs an explanation of a Laravel Clou
 2. Check staged environment changes and required resources before deployment.
 3. Monitor every deployment to completion with `cloud deploy:monitor -n`.
 4. For production changes, verify the application URL, logs, queues, scheduled tasks, and relevant resource health.
+
+<!-- クラウドにアプリを公開する作業手順 -->
