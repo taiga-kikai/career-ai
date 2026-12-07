@@ -1,3 +1,4 @@
+# Laravelの一時保存ファイルをGitから除外
 *
 !data/
 !locks/
