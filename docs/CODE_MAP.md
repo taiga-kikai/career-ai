@@ -279,3 +279,5 @@ Factoryはテスト用データの作り方、Seederは開発DBへ入れるサ�
 ## 案内対象に含めていないもの
 
 vendor/とnode_modules/はComposer/npmが取得する外部ライブラリです。storage/framework/やbootstrap/cache/の実行時ファイルはLaravelの生成物です。実際の.envやローカルDBファイルは秘密情報・個人データを含むためGitで追跡しません。通常の機能変更では直接編集しません。
+
+<!-- ファイルの場所と役割を用途別に案内 -->
