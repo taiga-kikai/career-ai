@@ -66,3 +66,5 @@ Use parameterized tests for:
 If the cases need a different setup, a different behavior, or different assertions, write separate tests. One test function with a branch in the body is two tests in one function.
 
 Give each data-provider case a key that states the difference. A failure then identifies the case without requiring you to count positions.
+
+<!-- テストで使うサンプルデータの作り方 -->
