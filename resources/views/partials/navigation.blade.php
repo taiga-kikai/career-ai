@@ -15,3 +15,4 @@
     </nav>
     <div class="mt-auto rounded-2xl bg-[#f7ecd9] p-4"><p class="text-sm font-semibold text-[#805a3b]">✦ ひとつずつで大丈夫</p><p class="mt-2 text-[11px] leading-5 text-[#80684f]">自分のペースで、今日できることから。</p></div>
 </aside>
+{{-- 各画面に移動する共通ナビゲーション --}}
