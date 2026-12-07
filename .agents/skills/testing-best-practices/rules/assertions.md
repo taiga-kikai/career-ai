@@ -58,3 +58,5 @@ A status code is not the complete result of a write operation. Assert each of th
 - The notifications and the mail that the operation sends.
 
 On the failure path, assert that the operation makes none of these changes. A test that asserts only `assertOk()` passes even when the application saves no record.
+
+<!-- テスト結果を期待値と比較する方法 -->
