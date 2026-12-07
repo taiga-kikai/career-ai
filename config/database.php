@@ -1,4 +1,5 @@
 <?php
+// 使用するDBと接続方法の設定
 
 use Illuminate\Support\Str;
 use Pdo\Mysql;
