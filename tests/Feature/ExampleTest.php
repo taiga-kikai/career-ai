@@ -1,4 +1,5 @@
 <?php
+// Webページの応答を確認するテスト例
 
 namespace Tests\Feature;
 
