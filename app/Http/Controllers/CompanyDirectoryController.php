@@ -1,4 +1,5 @@
 <?php
+// 企業情報の表示・編集・比較の処理
 
 namespace App\Http\Controllers;
 
