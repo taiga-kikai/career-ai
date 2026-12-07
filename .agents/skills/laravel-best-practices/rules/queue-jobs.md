@@ -115,3 +115,5 @@ public function retryUntil(): DateTimeInterface
 ## Use Horizon for Redis queue operations
 
 Laravel Horizon provides monitoring, balancing, metrics, and supervisor configuration for Redis queues. It does not support non-Redis queue drivers.
+
+<!-- 重い処理を後から実行させる手順 -->
