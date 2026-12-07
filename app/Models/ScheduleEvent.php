@@ -1,4 +1,5 @@
 <?php
+// 面接や締切などの予定データ
 
 namespace App\Models;
 
