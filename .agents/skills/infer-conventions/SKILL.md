@@ -103,3 +103,5 @@ Examples:
 - Huge app: each dimension is a bounded grep plus a handful of file reads. Sample representative files, do not read everything.
 - Re-runs: reading `.ai/rules` in Step 0 makes re-runs incremental, so only new or undecided dimensions surface.
 - Non-standard layout (modules, DDD): the open-ended pass catches the layout itself as convention #1. Adapt the globs in the mapping table to the observed paths.
+
+<!-- 既存コードから書き方のルールを読み取る手順 -->
