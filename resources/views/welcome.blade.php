@@ -1,3 +1,4 @@
+{{-- ログイン画面。BladeとHTMLでフォームを表示し、CSSでボタンや入力欄の見た目を整える。 --}}
 <!doctype html>
 <html lang="ja">
 <head>
