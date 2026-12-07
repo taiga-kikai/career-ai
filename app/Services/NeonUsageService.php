@@ -1,4 +1,5 @@
 <?php
+// NeonのDB容量や利用状況の取得
 
 namespace App\Services;
 
