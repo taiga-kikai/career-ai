@@ -1,4 +1,5 @@
 <?php
+// 応募先に結果が分かる日付を追加
 
 use Illuminate\Database\Migrations\Migration;
 use Illuminate\Database\Schema\Blueprint;
