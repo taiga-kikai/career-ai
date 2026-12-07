@@ -1,3 +1,4 @@
+# Gitでの改行やファイルの扱い
 * text=auto eol=lf
 
 *.blade.php diff=html
