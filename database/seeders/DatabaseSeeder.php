@@ -1,4 +1,5 @@
 <?php
+// DBに初期データを入れる入口
 
 namespace Database\Seeders;
 
