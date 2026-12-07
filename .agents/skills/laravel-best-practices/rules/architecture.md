@@ -217,3 +217,5 @@ class Customer extends Model
     }
 }
 ```
+
+<!-- Laravelの役割分担と設計方針 -->
