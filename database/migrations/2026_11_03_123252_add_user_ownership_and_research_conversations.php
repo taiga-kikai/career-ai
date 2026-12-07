@@ -1,4 +1,5 @@
 <?php
+// データを利用者に紐づけ企業研究の会話を保存
 
 use Illuminate\Database\Migrations\Migration;
 use Illuminate\Database\Schema\Blueprint;
