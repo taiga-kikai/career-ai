@@ -52,3 +52,5 @@ php artisan make:mail OrderShipped --markdown=mail.orders.shipped
 ## Separate content and delivery tests
 
 Test rendered content by instantiating the mailable and using assertions such as `assertSeeInHtml()` and `assertSeeInText()`. Test delivery separately with `Mail::fake()` and `assertSent()` or `assertQueued()` so failures identify the affected behavior.
+
+<!-- Laravelでメールを送る際のガイド -->
