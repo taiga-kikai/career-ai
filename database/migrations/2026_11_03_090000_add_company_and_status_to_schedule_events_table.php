@@ -1,4 +1,5 @@
 <?php
+// 予定の会社名と状態を保存できるようにする
 
 use Illuminate\Database\Migrations\Migration;
 use Illuminate\Database\Schema\Blueprint;
