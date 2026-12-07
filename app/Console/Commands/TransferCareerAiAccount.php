@@ -1,4 +1,5 @@
 <?php
+// 別のDBへアカウントと応募データを移すコマンド
 
 namespace App\Console\Commands;
 
