@@ -1,4 +1,5 @@
 <?php
+// 招待リンクの発行とアカウント登録
 
 namespace App\Http\Controllers;
 
