@@ -16,3 +16,4 @@
 <label class="block text-sm font-medium">PINをもう一度入力<input name="pin_confirmation" type="password" inputmode="numeric" pattern="[0-9]{4}|[0-9]{6}" minlength="4" maxlength="6" required class="mt-1.5 w-full rounded-xl border border-[#e8ddce] bg-white px-3.5 py-3 outline-none focus:border-[#c88b64]"></label>
 <button class="w-full rounded-xl bg-[#744c37] px-4 py-3 font-semibold text-white hover:bg-[#8a5c40]">登録してログイン</button></form>
 </main></body></html>
+{{-- 招待リンクからアカウントを作る画面 --}}
