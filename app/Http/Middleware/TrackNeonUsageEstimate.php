@@ -1,4 +1,5 @@
 <?php
+// Web処理後にNeonの利用時間を記録
 
 namespace App\Http\Middleware;
 
