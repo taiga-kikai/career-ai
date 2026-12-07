@@ -1,4 +1,5 @@
 <?php
+// Googleと認証し予定を登録・更新する処理
 
 namespace App\Services;
 
