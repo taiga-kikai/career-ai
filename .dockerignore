@@ -1,3 +1,4 @@
+# Dockerに持ち込まないファイルの指定
 .git
 .github
 .env
