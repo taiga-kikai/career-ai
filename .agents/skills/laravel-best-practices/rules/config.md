@@ -83,3 +83,5 @@ If the application supports localization, put user-facing strings in language fi
 // In a localized application
 return back()->with('message', __('app.article_added'));
 ```
+
+<!-- アプリの設定値の扱い方 -->
