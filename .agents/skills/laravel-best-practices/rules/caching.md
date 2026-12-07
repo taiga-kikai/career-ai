@@ -98,3 +98,5 @@ The failover driver tries each configured store in order when a store operation 
 ```php
 'failover' => ['driver' => 'failover', 'stores' => ['redis', 'database']],
 ```
+
+<!-- 結果の一時保存と更新の方針 -->
