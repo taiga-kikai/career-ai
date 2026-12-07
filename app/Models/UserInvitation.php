@@ -1,4 +1,5 @@
 <?php
+// 招待リンクと利用状況のデータ
 
 namespace App\Models;
 
