@@ -1,4 +1,5 @@
 <?php
+// GeminiやGoogleなど外部サービスの設定
 
 return [
 
