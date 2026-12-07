@@ -1,4 +1,5 @@
 <?php
+// 利用者アカウントのサンプルを作るテスト補助
 
 namespace Database\Factories;
 
