@@ -1,4 +1,5 @@
 <?php
+// ES書類のサンプルを作るテスト補助
 
 namespace Database\Factories;
 
