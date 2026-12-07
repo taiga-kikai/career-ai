@@ -1,3 +1,4 @@
+# Laravelが動作中に作るファイルをGitから除外
 compiled.php
 config.php
 down
