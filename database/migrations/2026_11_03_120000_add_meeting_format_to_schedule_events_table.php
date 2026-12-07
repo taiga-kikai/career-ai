@@ -1,4 +1,5 @@
 <?php
+// 予定にオンライン・対面などの項目を追加
 
 use Illuminate\Database\Migrations\Migration;
 use Illuminate\Database\Schema\Blueprint;
