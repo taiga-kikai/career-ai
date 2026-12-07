@@ -70,3 +70,5 @@ The `#[CollectedBy]` attribute declares the custom collection class without requ
 #[CollectedBy(UserCollection::class)]
 class User extends Model {}
 ```
+
+<!-- データの一覧を絞り込み・変換する手順 -->
