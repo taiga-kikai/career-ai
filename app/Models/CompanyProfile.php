@@ -1,4 +1,5 @@
 <?php
+// 給与・休日など比較に使う企業データ
 
 namespace App\Models;
 
