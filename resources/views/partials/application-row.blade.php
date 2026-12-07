@@ -22,3 +22,4 @@
     <p class="text-xs leading-5 text-[#80684f] sm:text-sm">{{ $application['detail'] }}</p>
     <div class="text-xs leading-5 text-[#9b876f] md:text-[11px]"><span class="font-semibold md:hidden">最終更新：</span>@if ($application['lastUpdatedAt'])<time datetime="{{ $application['lastUpdatedAtIso'] }}" class="whitespace-nowrap tabular-nums">{{ $application['lastUpdatedAt'] }}</time>@else<span>未記録</span>@endif</div>
 </article>
+{{-- 応募先一覧の1行分の表示 --}}
