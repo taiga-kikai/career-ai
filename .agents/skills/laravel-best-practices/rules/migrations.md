@@ -65,3 +65,5 @@ Implement `down()` when you can safely reverse the change. A rollback that drops
 ## Keep migrations focused
 
 Keep each migration small enough to reason about, deploy, and reverse. Separate long-running backfills from schema changes when the split reduces locks and supports phased deployment. Do not split related operations only to enforce a blanket separation between data definition and data manipulation.
+
+<!-- DBの表や項目の変更を管理する手順 -->
