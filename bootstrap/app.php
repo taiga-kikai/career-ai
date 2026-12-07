@@ -1,4 +1,5 @@
 <?php
+// Laravel起動時にURLや共通処理を登録
 
 use App\Http\Middleware\TrackNeonUsageEstimate;
 use Illuminate\Foundation\Application;
