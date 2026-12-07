@@ -1,4 +1,7 @@
-# Gitでの改行やファイルの扱い
+# Gitに入れるファイルの改行や差分の扱い
+# Gitに記録するファイルを、どう扱うか決める設定です。
+# 例：下の text=auto eol=lf は、テキストと判定したファイルの改行を LF にそろえます。
+# 例：*.php diff=php は、PHPファイルの変更前と変更後を比較するときの指定です。
 * text=auto eol=lf
 
 *.blade.php diff=html
