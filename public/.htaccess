@@ -1,3 +1,4 @@
+# Apacheでアクセスを受け取り、Laravelの入口へ案内します。
 <IfModule mod_rewrite.c>
     <IfModule mod_negotiation.c>
         Options -MultiViews -Indexes
