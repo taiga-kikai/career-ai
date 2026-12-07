@@ -71,3 +71,4 @@
     <a href="{{ $neonUsage['console_url'] }}" target="_blank" rel="noopener noreferrer" class="mt-3 inline-flex rounded-xl border border-[#eadfce] bg-white px-3 py-2 text-xs font-semibold text-[#80684f] hover:bg-[#f8efdf]">Neon管理画面で確認・変更 →</a>
 </section>
 @endif
+{{-- Neonの利用状況を表示するカード --}}
