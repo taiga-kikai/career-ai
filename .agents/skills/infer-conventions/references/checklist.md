@@ -135,3 +135,5 @@ No Livewire/Inertia/Flux package is installed. This app may be API-only. Confirm
 ---
 
 Genuine forks only. Every row survived the "no tool can decide this, and it isn't the default" filter. Give each applicable dimension exactly one verdict: pattern, conflict, default, no-signal, tooling-owned, or already-recorded. The rows tagged (architecture) are where the highest-value rules come from.
+
+<!-- 既存コードの作法を見つけるための確認表 -->
