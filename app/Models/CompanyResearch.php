@@ -1,4 +1,5 @@
 <?php
+// 旧企業研究機能のデータ定義
 
 namespace App\Models;
 
