@@ -45,3 +45,5 @@ Send an input value that is not valid through the application, and assert the er
 The rule-class test owns the matrix of values that pass and fail. The endpoint test proves that the endpoint applies the rule and that the user receives the message.
 
 When both tests contain the matrix, move it to the rule-class test and retain one case in the endpoint test. Never remove the last case, because the rule-class test still passes if the request omits the rule. The same division applies to policies, scopes, and other classes called by a request.
+
+<!-- URLにアクセスして動作を確認するテストの書き方 -->
