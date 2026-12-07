@@ -1,4 +1,5 @@
 <?php
+// 開発確認用の架空の応募データ
 
 namespace App;
 
