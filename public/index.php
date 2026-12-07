@@ -1,4 +1,5 @@
 <?php
+// ブラウザからのリクエストをLaravelに渡す入口です。
 
 use Illuminate\Foundation\Application;
 use Illuminate\Http\Request;
