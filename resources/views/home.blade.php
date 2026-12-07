@@ -1,3 +1,4 @@
+{{-- ログイン後のホーム画面。BladeとHTMLで応募状況や直近の予定を表示し、CSSで見た目を整える。 --}}
 @extends('documents.layout')
 @section('title', 'ホーム')
 @section('header-title', 'ホーム')
