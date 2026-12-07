@@ -50,3 +50,5 @@ Notification::route('mail', 'admin@example.com')->notify(new SystemAlert());
 ## Implement `HasLocalePreference` on notifiable models
 
 Implement `HasLocalePreference::preferredLocale()` on a notifiable model when notifications and mailables should use the recipient's locale. Laravel also preserves that locale for queued delivery. An explicit `locale()` call can still override the preference for an individual notification.
+
+<!-- 処理の発生や通知を伝える仕組みのガイド -->
