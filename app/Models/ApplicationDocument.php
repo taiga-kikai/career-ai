@@ -1,4 +1,5 @@
 <?php
+// 応募先に紐づくESや書類のデータ
 
 namespace App\Models;
 
