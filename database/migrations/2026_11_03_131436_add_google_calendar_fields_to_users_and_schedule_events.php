@@ -1,4 +1,5 @@
 <?php
+// Google連携情報と予定IDの項目を追加
 
 use Illuminate\Database\Migrations\Migration;
 use Illuminate\Database\Schema\Blueprint;
