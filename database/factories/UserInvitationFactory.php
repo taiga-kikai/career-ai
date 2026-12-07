@@ -1,4 +1,5 @@
 <?php
+// 招待リンクのサンプルを作るテスト補助
 
 namespace Database\Factories;
 
