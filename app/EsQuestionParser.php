@@ -1,4 +1,5 @@
 <?php
+// ESを設問と回答に分ける処理
 
 namespace App;
 
