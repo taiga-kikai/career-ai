@@ -155,3 +155,5 @@ Http::fake([
     'api.example.com/*' => Http::failedConnection(),
 ]);
 ```
+
+<!-- 外部APIにリクエストを送る手順 -->
