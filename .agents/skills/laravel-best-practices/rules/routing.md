@@ -104,3 +104,5 @@ public function store(StorePostRequest $request, CreatePostAction $create): Redi
 ```
 
 A form request can perform validation and authorization before the controller runs. Do not repeat its rules in the controller. Keep simple, endpoint-specific validation inline when extraction would not improve reuse or clarity. See the validation rules for details.
+
+<!-- URLと処理の対応を決める手順 -->
