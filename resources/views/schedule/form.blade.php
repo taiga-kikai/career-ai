@@ -121,3 +121,4 @@
 </script>
 @if ($event)<form id="delete-schedule-event" method="POST" action="{{ route('schedule.destroy', $event) }}" class="hidden">@csrf @method('DELETE')</form><script>document.getElementById('delete-schedule-event').addEventListener('submit', (event) => { if (!window.confirm('この予定を削除しますか？')) event.preventDefault(); });</script>@endif
 @endsection
+{{-- 面接や締切などの予定を入力する画面 --}}
