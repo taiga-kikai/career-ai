@@ -39,3 +39,4 @@
 
 @if ($editableApplications->isNotEmpty())<section class="rounded-2xl border border-[#eadfce] bg-[#f8f1e7] p-4 sm:p-5"><h2 class="font-semibold">情報を追加できる企業</h2><p class="mt-1 text-xs text-[#80684f]">企業・応募管理に登録済みで、まだ比較情報がない企業です。</p><div class="mt-3 flex flex-wrap gap-2">@foreach ($editableApplications as $application)<a href="{{ route('research.edit', $application) }}" class="rounded-full border border-[#e3d4c1] bg-[#fffaf3] px-3 py-2 text-xs font-medium text-[#685442] hover:border-[#c88b64]">＋ {{ $application->company }}（{{ $categoryLabels[$application->category] ?? $application->category }}）</a>@endforeach</div></section>@endif
 @endsection
+{{-- 登録した企業情報の一覧と項目別の比較画面 --}}
