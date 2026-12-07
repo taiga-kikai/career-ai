@@ -1,2 +1,3 @@
+# Search crawler rules for this site.
 User-agent: *
 Disallow:
