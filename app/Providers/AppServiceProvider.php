@@ -1,4 +1,5 @@
 <?php
+// Laravel起動時の共通設定
 
 namespace App\Providers;
 
