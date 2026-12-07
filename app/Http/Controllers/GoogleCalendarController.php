@@ -1,4 +1,5 @@
 <?php
+// Googleカレンダーの連携と予定登録
 
 namespace App\Http\Controllers;
 
