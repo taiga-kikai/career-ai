@@ -1,4 +1,5 @@
 FROM composer:2 AS composer-deps
+# Docker実行環境の組み立て手順
 WORKDIR /app
 COPY composer.json composer.lock ./
 RUN composer install --no-dev --no-interaction --prefer-dist --no-scripts --optimize-autoloader
