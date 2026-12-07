@@ -36,3 +36,5 @@ Do not write `test_store()`, `test_it_works()`, or `test_validation()`, because 
 Write one test class for each class under test. If one file covers separate actions in a lifecycle, write a separate test class for each action, such as `StoreOrderControllerTest` and `UpdateOrderControllerTest`.
 
 Use the `#[Group]` attribute to mark the tests that a run must select or must skip. Do not use a group to give structure to a file, because a class gives the structure.
+
+<!-- 何を確かめるか分かるテスト名の付け方 -->
