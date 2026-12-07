@@ -34,3 +34,5 @@ return view('dashboard', compact('users'))
 ## Share parent component props with `@aware`
 
 Use `@aware` when a nested component needs a prop explicitly passed to an ancestor component. `@aware` does not expose an ancestor's default prop value unless that value was passed through the attribute bag.
+
+<!-- Bladeで画面を読みやすく作る手順 -->
