@@ -1,4 +1,5 @@
 <?php
+// 開発用の応募データをDBに入れる処理
 
 namespace Database\Seeders;
 
