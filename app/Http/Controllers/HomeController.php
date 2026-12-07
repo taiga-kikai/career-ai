@@ -1,4 +1,5 @@
 <?php
+// ホーム画面に表示する応募数と予定の集計
 
 namespace App\Http\Controllers;
 
