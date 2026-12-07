@@ -1,4 +1,5 @@
 <?php
+// 小さな処理を確認するテストのひな形
 
 namespace Tests\Unit;
 
