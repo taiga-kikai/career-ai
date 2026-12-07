@@ -4,9 +4,21 @@
 
 ## コードの場所を知りたい方へ
 
-ファイルごとの役割や、URLから画面・DBまで処理がつながる順番を初心者向けにまとめました。まずは[Career AIファイル案内](docs/CODE_MAP.md)をご覧ください。
+GitHubで「どこに何があるか」を見るときは、まずこの表からたどれます。
 
-機能を人に紹介するときの順番と、画面操作からGemini・DBまでの処理を追う資料は[機能紹介ガイド](docs/FEATURE_TOUR.md)にあります。
+| ファイル・フォルダ | 何が入っている？ |
+| --- | --- |
+| [`resources/views/`](resources/views) | 利用者が見る画面。応募先の一覧や登録フォームは [`applications.blade.php`](resources/views/applications.blade.php) にあります。 |
+| [`routes/web.php`](routes/web.php) | URLと操作に応じて、どの処理に渡すかを決める入口です。ここで保存するわけではありません。 |
+| [`app/Http/Controllers/`](app/Http/Controllers) | 画面から届いた入力を確認し、登録・更新・削除などの処理を進めます。 |
+| [`app/Models/`](app/Models) | 応募先や予定を、PHPからデータベースに保存したり読み出したりするための定義です。 |
+| [`database/migrations/`](database/migrations) | データベースの表や項目を作るための設計書です。実際の応募データが入っているわけではありません。 |
+| [`config/`](config) | データベースの接続方法など、アプリを動かす設定をまとめています。 |
+
+**例：応募先を保存する流れ**  
+[登録画面](resources/views/applications.blade.php)で入力する → [保存リクエストの入口](routes/web.php#L33)が担当の処理に渡す → [コントローラーの `store()`](app/Http/Controllers/ApplicationManagementPreviewController.php#L53) が会社名などを確認し、[`CareerApplication` モデル](app/Models/CareerApplication.php)を通じて保存する。
+
+ほかのファイルの役割は[ファイル案内](docs/CODE_MAP.md)、ES整理やGoogleカレンダー連携まで追うときは[機能紹介ガイド](docs/FEATURE_TOUR.md)をご覧ください。
 
 ## クイックリンク
 
