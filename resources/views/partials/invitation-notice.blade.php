@@ -5,3 +5,4 @@
 </div>
 @endif
 @if (session('logged_out'))<p role="status" class="mb-5 rounded-xl border border-[#cbd9c4] bg-[#edf3e9] px-4 py-3 text-sm font-medium text-[#4e704f]">{{ session('logged_out') }}</p>@endif
+{{-- アカウント招待に関する案内表示 --}}
