@@ -8,3 +8,4 @@
     @include('documents.form', ['applications' => $applications])
 @endif
 @endsection
+{{-- ESを新規登録する画面 --}}
