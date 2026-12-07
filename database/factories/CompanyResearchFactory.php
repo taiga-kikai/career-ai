@@ -1,4 +1,5 @@
 <?php
+// 旧企業研究の結果のサンプルを作るテスト補助
 
 namespace Database\Factories;
 
