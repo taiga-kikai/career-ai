@@ -1,3 +1,4 @@
+# Gitの履歴に含めないファイルの指定
 *.log
 .DS_Store
 .env
