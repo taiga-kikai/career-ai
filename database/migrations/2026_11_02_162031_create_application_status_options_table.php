@@ -1,4 +1,5 @@
 <?php
+// 選考状況の選択肢を保存する表を作る
 
 use Illuminate\Database\Migrations\Migration;
 use Illuminate\Database\Schema\Blueprint;
