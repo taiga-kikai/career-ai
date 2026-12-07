@@ -25,3 +25,5 @@ public function test_escapes_dangerous_content_in_the_notification(): void
 ```
 
 Laravel provides defenses against mass assignment, unauthorized access, and unescaped output. Test that the application applies the correct defense to each attribute, route, and template.
+
+<!-- コードやテストで安全性を確認する手順 -->
