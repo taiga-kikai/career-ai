@@ -44,3 +44,5 @@ If the cause of a slow test is unclear, add an event listener or temporary log e
 - The run loads Xdebug for a test that does not need it.
 - `BCRYPT_ROUNDS` keeps the default value, because the project has no `.env.testing`.
 - The code under test calls the real `sleep()`, and `Sleep::fake()` then does not help.
+
+<!-- テストの実行時間を抑える手順 -->
