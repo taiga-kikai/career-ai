@@ -187,3 +187,5 @@ return view('users.index', compact('users'));
     {{ $user->profile->name }}
 @endforeach
 ```
+
+<!-- DBへの問い合わせを効率よくする手順 -->
