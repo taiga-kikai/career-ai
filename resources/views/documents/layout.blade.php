@@ -26,3 +26,4 @@ if(menuToggle&&sidebar&&menuBackdrop){const setMenuOpen=open=>{sidebar.classList
 </script>
 @stack('scripts')
 </body></html>
+{{-- 複数のページで使う共通の画面枠 --}}
