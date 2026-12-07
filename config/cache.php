@@ -1,4 +1,5 @@
 <?php
+// 一時保存するキャッシュの設定
 
 use Illuminate\Support\Str;
 
