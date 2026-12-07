@@ -1,4 +1,5 @@
 <?php
+// 応募先ごとの面接メモと練習質問
 
 namespace App\Models;
 
