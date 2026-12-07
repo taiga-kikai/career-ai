@@ -1,4 +1,5 @@
 <?php
+// 利用者のアカウントと関連データ
 
 namespace App\Models;
 
