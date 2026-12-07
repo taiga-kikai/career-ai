@@ -1,4 +1,5 @@
 <?php
+// 各コントローラーの共通の土台
 
 namespace App\Http\Controllers;
 
