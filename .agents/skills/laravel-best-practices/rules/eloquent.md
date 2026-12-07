@@ -156,3 +156,5 @@ Order::where('status', 'pending')->get();
 When a query builder operation should follow a model's configured table name, use `(new User)->getTable()`. For complex joins or raw SQL, explicit table names may be clearer. When the schema can change, cover those table references with tests.
 
 In migrations, use explicit table names rather than application models. Migrations are historical snapshots, but models and their scopes can change after you deploy a migration.
+
+<!-- LaravelからDBを読み書きする手順 -->
