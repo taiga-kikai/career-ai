@@ -1,4 +1,5 @@
 <?php
+// ログイン中の利用者のデータだけを扱う共通処理
 
 namespace App\Models\Concerns;
 
