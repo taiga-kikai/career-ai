@@ -40,3 +40,5 @@ Report each finding. Do not delete or rewrite a test without the user's approval
 - [ ] Each test of a write operation asserts the response, the state in the database, and the side effects.
 - [ ] Each fake has one assertion, and gives the class names unless the test asserts the complete result.
 - [ ] Each group of assertions stays on one subject, and each comparison uses `assertSame()`.
+
+<!-- テストの抜け漏れを見直すときの手順 -->
