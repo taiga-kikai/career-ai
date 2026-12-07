@@ -1,4 +1,5 @@
 <?php
+// ログイン状態などを一時保存する設定
 
 use Illuminate\Support\Str;
 
