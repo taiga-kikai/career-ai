@@ -1,4 +1,5 @@
 <?php
+// 対象データに利用者IDを必須にする
 
 use Illuminate\Database\Migrations\Migration;
 use Illuminate\Database\Schema\Blueprint;
