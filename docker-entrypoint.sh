@@ -1,4 +1,5 @@
 #!/bin/sh
+# Docker起動時にDBなどを準備
 set -eu
 PORT="${PORT:-10000}"
 if [ -z "${APP_KEY:-}" ]; then
