@@ -1,4 +1,5 @@
 <?php
+// 応募先と関連する書類や予定のデータ
 
 namespace App\Models;
 
