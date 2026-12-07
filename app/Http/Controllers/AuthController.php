@@ -1,4 +1,5 @@
 <?php
+// ログインとログアウトの処理
 
 namespace App\Http\Controllers;
 
