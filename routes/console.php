@@ -1,4 +1,5 @@
 <?php
+// Laravelのコマンドの登録
 
 use Illuminate\Foundation\Inspiring;
 use Illuminate\Support\Facades\Artisan;
