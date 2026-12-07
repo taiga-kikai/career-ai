@@ -31,3 +31,5 @@ $this->assertTrue(User::where('email', 'taylor@laravel.com')->exists());
 // Use this... the failure names the table and the attributes that it did not find...
 $this->assertDatabaseHas('users', ['email' => 'taylor@laravel.com']);
 ```
+
+<!-- どの機能をテストするかを見つける手順 -->
