@@ -87,3 +87,5 @@ public function after(): array
 ```
 
 Validation against mutable state does not prevent a race between validation and persistence. Enforce inventory, uniqueness, and similar invariants with database constraints, atomic updates, or a database transaction as appropriate.
+
+<!-- 入力内容が条件を満たすか確かめる手順 -->
