@@ -104,3 +104,5 @@ public function scopeOrderByLastLogin($query): void
     );
 }
 ```
+
+<!-- 複雑なDB検索を組み立てる手順 -->
