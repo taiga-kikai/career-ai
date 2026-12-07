@@ -50,3 +50,5 @@ Fake the exact endpoint that each test calls. Do not call `Http::fake()` without
 - If the shape of the serialized model is a contract, assert the exact keys of `toArray()`. The test then fails when the model exposes a new attribute.
 - Test application behavior caused by the schema, such as deleting dependent records through a cascade. Do not test the database engine's cascade implementation.
 - Use `LazilyRefreshDatabase` instead of `RefreshDatabase`. A test that does not use the database then does not run the migrations.
+
+<!-- テスト同士が影響しないようにする手順 -->
