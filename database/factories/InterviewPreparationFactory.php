@@ -1,4 +1,5 @@
 <?php
+// 面接メモのサンプルを作るテスト補助
 
 namespace Database\Factories;
 
