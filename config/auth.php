@@ -1,4 +1,5 @@
 <?php
+// ログインの判定と利用者データの設定
 
 use App\Models\User;
 
