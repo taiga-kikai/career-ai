@@ -75,3 +75,5 @@ class InvalidOrderException extends Exception
     }
 }
 ```
+
+<!-- エラーの処理と記録の方針 -->
