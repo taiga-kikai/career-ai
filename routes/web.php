@@ -1,4 +1,5 @@
 <?php
+// WebのURLと担当する処理の対応
 
 use App\Http\Controllers\ApplicationDocumentController;
 use App\Http\Controllers\ApplicationManagementPreviewController;
