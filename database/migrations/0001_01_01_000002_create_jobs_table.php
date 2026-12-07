@@ -1,4 +1,5 @@
 <?php
+// 後で実行する処理を管理する表を作る
 
 use Illuminate\Database\Migrations\Migration;
 use Illuminate\Database\Schema\Blueprint;
