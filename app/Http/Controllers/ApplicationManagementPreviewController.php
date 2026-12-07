@@ -1,4 +1,5 @@
 <?php
+// 応募先の登録・編集・削除の処理
 
 namespace App\Http\Controllers;
 
