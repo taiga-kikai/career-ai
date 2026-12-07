@@ -28,3 +28,4 @@
     practiceList.addEventListener('click', (event) => { if (event.target.closest('[data-remove-practice-question]')) { event.target.closest('[data-practice-question]').remove(); renumberPractice(); } });
 </script>
 @endsection
+{{-- 企業ごとの面接メモを入力する画面 --}}
