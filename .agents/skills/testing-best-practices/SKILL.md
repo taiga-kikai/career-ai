@@ -55,3 +55,5 @@ Most changes need more than one rule file.
 | Escaping, injection, cross-tenant access, and privilege checks | [`rules/security.md`](rules/security.md) |
 | Environment and CI settings for a slow suite | [`rules/performance.md`](rules/performance.md) |
 | Reviewing a test or suite | [`rules/review.md`](rules/review.md) |
+
+<!-- 自動テストを組み立てるための作業手順 -->
